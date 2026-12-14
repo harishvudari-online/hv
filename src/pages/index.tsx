@@ -310,6 +310,7 @@ export default function Home() {
         <meta name="twitter:description" content={data.seo.description} />
         <meta name="robots" content="index, follow" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="business-profile-verification" content="ML6ZpfE2ewsUYCQpFBQ1VFIdyII1JkJgMGnqBYY6PFM">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
